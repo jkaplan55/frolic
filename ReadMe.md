@@ -1,4 +1,6 @@
-# ISOr3
+# Frolic
+This repo was copied from ISOr3 on 12/24/26
+
 This package was created using the Min-DevKit for Max, an API and supporting tools for writing externals in modern C++.
 
 
